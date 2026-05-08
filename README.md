@@ -9,12 +9,10 @@
 
 </div>
 
----
-
 ## ✨ Overview
 
 <p align="center">
-  <img src="img/anchor_shift.jpg" alt="Anchor shift" width="400" />
+  <img src="img/anchor_shift.jpg" alt="Anchor shift" width="420" />
 </p>
 
 **CalMRL** is a multimodal representation learning framework designed for alignment calibration when some modalities are missing.
@@ -26,8 +24,9 @@ CalMRL combines two complementary goals:
 
 ## Update
 
+- (2026/05/08) The data used by CalMRL is released in HF.
+- (2026/05/08) The code of CalMRL is released.
 - (2026/05/01) CalMRL is accepted by ICML 2026.
-- (2026/05/01) The code of CalMRL is released.
 - (2025/11/15) The preprint of CalMRL is on arXiv.
 
 ---
