@@ -1,0 +1,71 @@
+{
+  "run_cfg": {
+    "default": "./config/calmrl/default_run_cfg.json"
+  },
+  "model_cfg": {
+    "default": "./config/calmrl/default_model_cfg.json"
+  },
+  "data_cfg": {
+    "train": [
+      {
+        "type": "annoindexed",
+        "training": true,
+        "name": "msrvtt_ret",
+        "txt": "datasets/annotations/msrvtt/descs_ret_train.json",
+        "vision": "datasets/MSRVTT/video_test",
+        "audio": "datasets/MSRVTT/audio_test",
+        "vision_transforms": "crop_flip",
+        "vision_format": "video_rawvideo",
+        "vision_sample_num": 8,
+        "audio_sample_num": 1,
+        "task": "ret%tv",
+        "epoch": 2,
+        "n_workers": 8,
+        "batch_size": 64
+      },
+      {
+        "type": "annoindexed",
+        "training": true,
+        "name": "audiocaps_train_ret",
+        "txt": "./datasets/annotations/audiocaps/audiocaps_train.json",
+        "audio": "./audiocaps_train/audio",
+        "audio_sample_num": 3,
+        "task": "ret%ta",
+        "epoch": 4,
+        "n_workers": 8,
+        "batch_size": 64
+      }
+    ],
+    "val": [
+      {
+        "type": "annoindexed",
+        "training": false,
+        "name": "msrvtt_ret",
+        "txt": "datasets/annotations/msrvtt/descs_ret_test.json",
+        "vision": "datasets/MSRVTT/video_test",
+        "vision_transforms": "crop_flip",
+        "vision_format": "video_rawvideo",
+        "audio": "datasets/MSRVTT/audio_test",
+        "vision_sample_num": 8,
+        "audio_sample_num": 1,
+        "task": "ret%tvas",
+        "n_workers": 8,
+        "batch_size": 32
+      },
+      {
+        "type": "annoindexed",
+        "training": false,
+        "name": "audiocaps_ret",
+        "txt": "datasets/annotations/audiocaps/descs_ret_test.json",
+        "audio": "datasets/audiocaps/audios",
+        "vision": "datasets/audiocaps/videos",
+        "audio_sample_num": 1,
+        "vision_format": "video_rawvideo",
+        "vision_sample_num": 8,
+        "task": "ret%tva",
+        "n_workers": 8,
+        "batch_size": 32
+      }
+    ]
+  }
+}
