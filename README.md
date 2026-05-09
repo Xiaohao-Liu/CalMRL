@@ -24,7 +24,7 @@ CalMRL combines two complementary goals:
 
 ## Update
 
-- (2026/05/08) The data used by CalMRL is released in HF.
+- (2026/05/09) The data used by CalMRL is released in HF.
 - (2026/05/08) The code of CalMRL is released.
 - (2026/05/01) CalMRL is accepted by ICML 2026.
 - (2025/11/15) The preprint of CalMRL is on arXiv.
@@ -118,12 +118,7 @@ pretrained_weights/
     └── EVA01_CLIP_g_14_psz14_s11B.pt
 ```
 
-### Optional checkpoints
-
-- Base PMRL checkpoint expected by the provided training script:
-  `model/weights/PMRL/base.pt`
-- Feature inference parameters loaded by `model/calmrl.py`:
-  `feature_inference_results/model.pt`
+Datasets can be downloaded from provided links of [xhLiu/MM_eval](https://huggingface.co/datasets/xhLiu/MM_eval) and [xhLiu/PMRL_data](https://huggingface.co/datasets/xhLiu/PMRL_data).
 
 If you use the warmup pipeline in `model/warmup.py`, make sure the exported file is moved or renamed to the path above.
 
