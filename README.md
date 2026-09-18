@@ -120,7 +120,7 @@ pretrained_weights/
 
 Datasets can be downloaded from provided links of [xhLiu/MM_eval](https://huggingface.co/datasets/xhLiu/MM_eval) and [xhLiu/PMRL_data](https://huggingface.co/datasets/xhLiu/PMRL_data).
 
-If you use the warmup pipeline in `model/warmup.py`, make sure the exported file is moved or renamed to the path above.
+If you use the warmup pipeline in `model/warmup.py`, make sure the exported file is moved or renamed to the path above. If you want to use the given features for warmup, see [xhLiu/PMRL_data/pretrain_pmrl_train_feature](https://huggingface.co/datasets/xhLiu/PMRL_data/blob/main/data/pretrain_pmrl_train_feature.pt).
 
 ---
 
